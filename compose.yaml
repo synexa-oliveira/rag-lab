@@ -1,0 +1,20 @@
+# Banco local do laboratório. Porta 5433 para não brigar com outro Postgres da máquina.
+# Só escuta em 127.0.0.1: nada fora deste computador alcança o banco.
+services:
+  banco:
+    image: pgvector/pgvector:0.8.7-pg17
+    environment:
+      POSTGRES_DB: raglab
+      POSTGRES_USER: raglab
+      POSTGRES_PASSWORD: ${RAGLAB_DB_SENHA:-raglab}
+    ports:
+      - "127.0.0.1:5433:5432"
+    volumes:
+      - dados-banco:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U raglab -d raglab"]
+      interval: 5s
+      retries: 10
+
+volumes:
+  dados-banco:

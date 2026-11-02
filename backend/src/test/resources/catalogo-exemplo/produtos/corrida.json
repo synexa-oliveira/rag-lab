@@ -1,0 +1,8 @@
+[
+  {"sku": "EX-COR-001", "nome": "Tênis Leve Asfalto", "marca": "Marca Teste", "categoria": "Corrida",
+   "precoCentavos": 27990, "estoque": 4,
+   "descricao": "Tênis de corrida com amortecimento macio para treinos longos no asfalto."},
+  {"sku": "EX-COR-002", "nome": "Meia de Compressão", "marca": "Marca Teste", "categoria": "Corrida",
+   "precoCentavos": 4990, "estoque": 0,
+   "descricao": "Meia de cano alto que ajuda a circulação em provas longas."}
+]

@@ -1,0 +1,55 @@
+#!/bin/sh
+# Gancho de pre-commit: barra segredo antes de ele entrar no git.
+# É a única PAREDE contra segredo indo para o git: roda na máquina, antes de o
+# segredo sair dela. O CI repete a busca, mas lá é só aviso (plano free do GitHub).
+#
+# Recusa o commit (saída 1) quando:
+#   - o gitleaks acha segredo nos arquivos preparados (valor redigido na tela);
+#   - o gitleaks não está instalado. Falhar aberto faria a parede sumir em
+#     silêncio na primeira máquina nova.
+#
+# Ligado por `git config core.hooksPath .githooks` (uma vez por clone; está no
+# README.md). Pular com --no-verify é decisão humana.
+#
+# Este arquivo precisa sair do checkout com LF: o .gitattributes do projeto tem
+# `.githooks/* text eol=lf`. Com CRLF, o sh quebra e recusa TODO commit.
+
+achar_gitleaks() {
+  if command -v gitleaks >/dev/null 2>&1; then
+    echo gitleaks
+    return 0
+  fi
+  # Terminal ou VS Code abertos antes da instalação não têm o PATH novo: tenta o
+  # lugar onde o winget põe o atalho (precisa do cygpath do Git for Windows).
+  # O git embutido do GitHub Desktop não tem cygpath: Desktop aberto antes da
+  # instalação recusa com a mensagem abaixo, e basta reabri-lo.
+  if [ -n "$LOCALAPPDATA" ] && command -v cygpath >/dev/null 2>&1; then
+    candidato="$(cygpath -u "$LOCALAPPDATA")/Microsoft/WinGet/Links/gitleaks.exe"
+    if [ -x "$candidato" ]; then
+      echo "$candidato"
+      return 0
+    fi
+  fi
+  return 1
+}
+
+GITLEAKS="$(achar_gitleaks)" || {
+  echo "" >&2
+  echo "COMMIT RECUSADO: o gitleaks não está instalado nesta máquina." >&2
+  echo "  Windows: winget install --id Gitleaks.Gitleaks --exact" >&2
+  echo "  Depois, feche e abra o terminal (ou o VS Code) e tente de novo." >&2
+  exit 1
+}
+
+set -- git --pre-commit --staged --redact --no-banner --verbose
+if [ -f .gitleaks-baseline.json ]; then
+  set -- "$@" --baseline-path .gitleaks-baseline.json
+fi
+
+if ! "$GITLEAKS" "$@"; then
+  echo "" >&2
+  echo "COMMIT RECUSADO: o gitleaks achou um possível segredo (detalhes acima, valor redigido)." >&2
+  echo "  Tire o segredo do arquivo, guarde-o num .env ignorado pelo git e prepare de novo." >&2
+  echo "  Falso positivo? Registre no .gitleaks.toml do projeto, com o porquê." >&2
+  exit 1
+fi

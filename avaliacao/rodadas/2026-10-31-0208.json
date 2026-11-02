@@ -1,0 +1,1908 @@
+{
+  "quando" : "2026-10-31-0208",
+  "degrau" : "1 (só sentido)",
+  "perguntas" : [ {
+    "id" : "N01",
+    "pergunta" : "Preciso de alguma coisa para levar água presa na bicicleta. O que vocês têm?",
+    "status" : 200,
+    "ms" : 9217,
+    "acertou" : true,
+    "motivos" : [ ],
+    "resposta" : {
+      "encontrado" : true,
+      "resposta" : "Para levar água na bike, temos:\n- Caramanhola Ciclare 750 ml (R$ 39,90): garrafa livre de BPA, com bico de fluxo rápido, própria para o quadro da bike. Cabe em qualquer suporte padrão. Em estoque.\n- Suporte de Caramanhola Ciclare (R$ 29,90): suporte de alumínio preso com dois parafusos nos furos do quadro, que segura firme em terreno irregular. Em estoque.\n\nOs dois se completam: a caramanhola leva a água e o suporte a prende no quadro.",
+      "fontes" : [ {
+        "n" : 2,
+        "chave" : "produto:PL-CIC-005",
+        "titulo" : "Caramanhola Ciclare 750 ml",
+        "precoCentavos" : 3990,
+        "estoque" : 30
+      }, {
+        "n" : 8,
+        "chave" : "produto:PL-CIC-006",
+        "titulo" : "Suporte de Caramanhola Ciclare",
+        "precoCentavos" : 2990,
+        "estoque" : 15
+      } ],
+      "trechos" : [ {
+        "n" : 1,
+        "chave" : "produto:PL-COR-014",
+        "titulo" : "Cinto de Hidratação Passolar",
+        "distancia" : 0.29238271713256836,
+        "precoCentavos" : 11990,
+        "estoque" : 10,
+        "citado" : false
+      }, {
+        "n" : 2,
+        "chave" : "produto:PL-CIC-005",
+        "titulo" : "Caramanhola Ciclare 750 ml",
+        "distancia" : 0.2968853712081909,
+        "precoCentavos" : 3990,
+        "estoque" : 30,
+        "citado" : true
+      }, {
+        "n" : 3,
+        "chave" : "produto:PL-CAM-013",
+        "titulo" : "Cantil Acampo 1 Litro",
+        "distancia" : 0.31346253494806664,
+        "precoCentavos" : 5990,
+        "estoque" : 16,
+        "citado" : false
+      }, {
+        "n" : 4,
+        "chave" : "produto:PL-ACA-020",
+        "titulo" : "Squeeze Pulsofit 1 Litro",
+        "distancia" : 0.32424354553222656,
+        "precoCentavos" : 2990,
+        "estoque" : 30,
+        "citado" : false
+      }, {
+        "n" : 5,
+        "chave" : "produto:PL-CIC-024",
+        "titulo" : "Selim Ciclare Anatômico com Gel",
+        "distancia" : 0.332123498194008,
+        "precoCentavos" : 9990,
+        "estoque" : 11,
+        "citado" : false
+      }, {
+        "n" : 6,
+        "chave" : "produto:PL-CIC-007",
+        "titulo" : "Capacete Pedalume Via",
+        "distancia" : 0.34820133447647095,
+        "precoCentavos" : 19990,
+        "estoque" : 10,
+        "citado" : false
+      }, {
+        "n" : 7,
+        "chave" : "produto:PL-CIC-019",
+        "titulo" : "Bolsa de Selim Pedalume",
+        "distancia" : 0.3512930660669157,
+        "precoCentavos" : 5990,
+        "estoque" : 14,
+        "citado" : false
+      }, {
+        "n" : 8,
+        "chave" : "produto:PL-CIC-006",
+        "titulo" : "Suporte de Caramanhola Ciclare",
+        "distancia" : 0.3706737381621432,
+        "precoCentavos" : 2990,
+        "estoque" : 15,
+        "citado" : true
+      } ],
+      "tempos" : {
+        "vetorMs" : 456,
+        "buscaMs" : 71,
+        "respostaMs" : 8141,
+        "totalMs" : 8669
+      },
+      "tokensDeContexto" : 3019
+    }
+  }, {
+    "id" : "N02",
+    "pergunta" : "Quanto custa a Tarumã 40?",
+    "status" : 200,
+    "ms" : 6069,
+    "acertou" : true,
+    "motivos" : [ ],
+    "resposta" : {
+      "encontrado" : true,
+      "resposta" : "A Mochila Serrabrava Tarumã 40 custa R$ 429,90 e está disponível, com 6 unidades em estoque.",
+      "fontes" : [ {
+        "n" : 1,
+        "chave" : "produto:PL-CAM-004",
+        "titulo" : "Mochila Serrabrava Tarumã 40",
+        "precoCentavos" : 42990,
+        "estoque" : 6
+      } ],
+      "trechos" : [ {
+        "n" : 1,
+        "chave" : "produto:PL-CAM-004",
+        "titulo" : "Mochila Serrabrava Tarumã 40",
+        "distancia" : 0.500646412334059,
+        "precoCentavos" : 42990,
+        "estoque" : 6,
+        "citado" : true
+      }, {
+        "n" : 2,
+        "chave" : "documento:avaliacoes-de-clientes#avaliacao-sobre-a-mochila-taruma-40",
+        "titulo" : "Avaliações de clientes",
+        "distancia" : 0.5337252935007382,
+        "precoCentavos" : null,
+        "estoque" : null,
+        "citado" : false
+      }, {
+        "n" : 3,
+        "chave" : "documento:pagamento#parcelamento",
+        "titulo" : "Formas de pagamento",
+        "distancia" : 0.5690363902427911,
+        "precoCentavos" : null,
+        "estoque" : null,
+        "citado" : false
+      }, {
+        "n" : 4,
+        "chave" : "documento:frete-e-entrega#frete-gratis",
+        "titulo" : "Frete e entrega",
+        "distancia" : 0.5861881077289581,
+        "precoCentavos" : null,
+        "estoque" : null,
+        "citado" : false
+      }, {
+        "n" : 5,
+        "chave" : "documento:frete-e-entrega#itens-volumosos",
+        "titulo" : "Frete e entrega",
+        "distancia" : 0.5888973457958273,
+        "precoCentavos" : null,
+        "estoque" : null,
+        "citado" : false
+      }, {
+        "n" : 6,
+        "chave" : "produto:PL-CAM-002",
+        "titulo" : "Barraca Serrabrava Família 4",
+        "distancia" : 0.5988480389804809,
+        "precoCentavos" : 89990,
+        "estoque" : 3,
+        "citado" : false
+      }, {
+        "n" : 7,
+        "chave" : "produto:PL-RAQ-021",
+        "titulo" : "Bolinhas de Tênis de Mesa Rededouro (6 Unidades)",
+        "distancia" : 0.5996838152597054,
+        "precoCentavos" : 1990,
+        "estoque" : 30,
+        "citado" : false
+      }, {
+        "n" : 8,
+        "chave" : "produto:PL-COL-007",
+        "titulo" : "Caneleira Quadrante",
+        "distancia" : 0.6123709082603455,
+        "precoCentavos" : 4990,
+        "estoque" : 20,
+        "citado" : false
+      } ],
+      "tempos" : {
+        "vetorMs" : 747,
+        "buscaMs" : 12,
+        "respostaMs" : 5285,
+        "totalMs" : 6045
+      },
+      "tokensDeContexto" : 2985
+    }
+  }, {
+    "id" : "N03",
+    "pergunta" : "Tem tênis de corrida abaixo de R$ 300 em estoque?",
+    "status" : 200,
+    "ms" : 6301,
+    "acertou" : true,
+    "motivos" : [ ],
+    "resposta" : {
+      "encontrado" : true,
+      "resposta" : "Sim! Temos dois tênis de corrida abaixo de R$ 300 em estoque: o Tênis Aurivento Brisa por R$ 249,90 (12 em estoque), leve, para treinos de até 10 km; e o Tênis Passolar Diário por R$ 289,90 (8 em estoque), bom para iniciantes. O Passolar Leveza Feminino (R$ 279,90) e o Infantil Aurivento Primeiros Passos (R$ 179,90) estão esgotados.",
+      "fontes" : [ {
+        "n" : 3,
+        "chave" : "produto:PL-COR-001",
+        "titulo" : "Tênis Aurivento Brisa",
+        "precoCentavos" : 24990,
+        "estoque" : 12
+      }, {
+        "n" : 4,
+        "chave" : "produto:PL-COR-003",
+        "titulo" : "Tênis Passolar Diário",
+        "precoCentavos" : 28990,
+        "estoque" : 8
+      }, {
+        "n" : 1,
+        "chave" : "produto:PL-COR-005",
+        "titulo" : "Tênis Infantil Aurivento Primeiros Passos",
+        "precoCentavos" : 17990,
+        "estoque" : 0
+      }, {
+        "n" : 2,
+        "chave" : "produto:PL-COR-008",
+        "titulo" : "Tênis Passolar Leveza Feminino",
+        "precoCentavos" : 27990,
+        "estoque" : 0
+      } ],
+      "trechos" : [ {
+        "n" : 1,
+        "chave" : "produto:PL-COR-005",
+        "titulo" : "Tênis Infantil Aurivento Primeiros Passos",
+        "distancia" : 0.43816889269669657,
+        "precoCentavos" : 17990,
+        "estoque" : 0,
+        "citado" : true
+      }, {
+        "n" : 2,
+        "chave" : "produto:PL-COR-008",
+        "titulo" : "Tênis Passolar Leveza Feminino",
+        "distancia" : 0.4567305769484882,
+        "precoCentavos" : 27990,
+        "estoque" : 0,
+        "citado" : true
+      }, {
+        "n" : 3,
+        "chave" : "produto:PL-COR-001",
+        "titulo" : "Tênis Aurivento Brisa",
+        "distancia" : 0.4569136551721469,
+        "precoCentavos" : 24990,
+        "estoque" : 12,
+        "citado" : true
+      }, {
+        "n" : 4,
+        "chave" : "produto:PL-COR-003",
+        "titulo" : "Tênis Passolar Diário",
+        "distancia" : 0.45693665742874146,
+        "precoCentavos" : 28990,
+        "estoque" : 8,
+        "citado" : true
+      }, {
+        "n" : 5,
+        "chave" : "produto:PL-COR-004",
+        "titulo" : "Tênis Passolar Trilheiro",
+        "distancia" : 0.47243547439575195,
+        "precoCentavos" : 39990,
+        "estoque" : 6,
+        "citado" : false
+      }, {
+        "n" : 6,
+        "chave" : "produto:PL-COR-006",
+        "titulo" : "Tênis Passolar Ritmo",
+        "distancia" : 0.4769233153416693,
+        "precoCentavos" : 31990,
+        "estoque" : 9,
+        "citado" : false
+      }, {
+        "n" : 7,
+        "chave" : "produto:PL-COR-009",
+        "titulo" : "Meia de Corrida Passolar Cano Curto (3 pares)",
+        "distancia" : 0.47962021827697754,
+        "precoCentavos" : 5990,
+        "estoque" : 25,
+        "citado" : false
+      }, {
+        "n" : 8,
+        "chave" : "produto:PL-COR-007",
+        "titulo" : "Tênis Aurivento Maratona",
+        "distancia" : 0.47993949175241546,
+        "precoCentavos" : 46990,
+        "estoque" : 3,
+        "citado" : false
+      } ],
+      "tempos" : {
+        "vetorMs" : 246,
+        "buscaMs" : 21,
+        "respostaMs" : 6008,
+        "totalMs" : 6277
+      },
+      "tokensDeContexto" : 3089
+    }
+  }, {
+    "id" : "N04",
+    "pergunta" : "A bicicleta Pedalume Trilha 29 está disponível?",
+    "status" : 200,
+    "ms" : 46948,
+    "acertou" : true,
+    "motivos" : [ ],
+    "resposta" : {
+      "encontrado" : true,
+      "resposta" : "Não, a Bicicleta Pedalume Trilha 29 (R$ 2.499,90) está esgotada no momento.",
+      "fontes" : [ {
+        "n" : 1,
+        "chave" : "produto:PL-CIC-001",
+        "titulo" : "Bicicleta Pedalume Trilha 29",
+        "precoCentavos" : 249990,
+        "estoque" : 0
+      } ],
+      "trechos" : [ {
+        "n" : 1,
+        "chave" : "produto:PL-CIC-001",
+        "titulo" : "Bicicleta Pedalume Trilha 29",
+        "distancia" : 0.31122706465558714,
+        "precoCentavos" : 249990,
+        "estoque" : 0,
+        "citado" : true
+      }, {
+        "n" : 2,
+        "chave" : "produto:PL-CIC-002",
+        "titulo" : "Bicicleta Pedalume Urbana 700",
+        "distancia" : 0.43086180502999083,
+        "precoCentavos" : 189990,
+        "estoque" : 3,
+        "citado" : false
+      }, {
+        "n" : 3,
+        "chave" : "produto:PL-CIC-023",
+        "titulo" : "Paralama Pedalume (Par)",
+        "distancia" : 0.4367088750947823,
+        "precoCentavos" : 6990,
+        "estoque" : 9,
+        "citado" : false
+      }, {
+        "n" : 4,
+        "chave" : "documento:frete-e-entrega#itens-volumosos",
+        "titulo" : "Frete e entrega",
+        "distancia" : 0.45992563545480325,
+        "precoCentavos" : null,
+        "estoque" : null,
+        "citado" : false
+      }, {
+        "n" : 5,
+        "chave" : "produto:PL-CIC-012",
+        "titulo" : "Câmara de Ar Ciclare Aro 29",
+        "distancia" : 0.4656916301618025,
+        "precoCentavos" : 3490,
+        "estoque" : 40,
+        "citado" : false
+      }, {
+        "n" : 6,
+        "chave" : "produto:PL-CIC-007",
+        "titulo" : "Capacete Pedalume Via",
+        "distancia" : 0.4671003261684945,
+        "precoCentavos" : 19990,
+        "estoque" : 10,
+        "citado" : false
+      }, {
+        "n" : 7,
+        "chave" : "produto:PL-CIC-022",
+        "titulo" : "Pedal Clip Ciclare MTB",
+        "distancia" : 0.4699752682491648,
+        "precoCentavos" : 21990,
+        "estoque" : 4,
+        "citado" : false
+      }, {
+        "n" : 8,
+        "chave" : "produto:PL-CIC-003",
+        "titulo" : "Bicicleta Ciclare Speed Asfalto",
+        "distancia" : 0.48158035011642775,
+        "precoCentavos" : 459990,
+        "estoque" : 2,
+        "citado" : false
+      } ],
+      "tempos" : {
+        "vetorMs" : 41212,
+        "buscaMs" : 62,
+        "respostaMs" : 5650,
+        "totalMs" : 46924
+      },
+      "tokensDeContexto" : 3044
+    }
+  }, {
+    "id" : "N05",
+    "pergunta" : "Posso trocar um produto que custou mais de R$ 500?",
+    "status" : 200,
+    "ms" : 9804,
+    "acertou" : true,
+    "motivos" : [ ],
+    "resposta" : {
+      "encontrado" : true,
+      "resposta" : "Sim, pode! A troca vale para qualquer produto, seja qual for o valor da compra. Você tem 30 dias corridos, contados da entrega, e o produto precisa estar sem sinais de uso, com etiqueta e na embalagem original. Para pedir, vá em \"Meus pedidos\", escolha o pedido e clique em \"Solicitar troca\". Atenção: protetor de ouvido, touca de natação e protetor solar abertos não podem ser trocados, a menos que tenham defeito.",
+      "fontes" : [ {
+        "n" : 1,
+        "chave" : "documento:troca-e-devolucao#prazo-para-troca",
+        "titulo" : "Política de troca e devolução",
+        "precoCentavos" : null,
+        "estoque" : null
+      }, {
+        "n" : 4,
+        "chave" : "documento:troca-e-devolucao#como-pedir-a-troca",
+        "titulo" : "Política de troca e devolução",
+        "precoCentavos" : null,
+        "estoque" : null
+      }, {
+        "n" : 2,
+        "chave" : "documento:troca-e-devolucao#itens-que-nao-podem-ser-trocados",
+        "titulo" : "Política de troca e devolução",
+        "precoCentavos" : null,
+        "estoque" : null
+      } ],
+      "trechos" : [ {
+        "n" : 1,
+        "chave" : "documento:troca-e-devolucao#prazo-para-troca",
+        "titulo" : "Política de troca e devolução",
+        "distancia" : 0.43377814989620866,
+        "precoCentavos" : null,
+        "estoque" : null,
+        "citado" : true
+      }, {
+        "n" : 2,
+        "chave" : "documento:troca-e-devolucao#itens-que-nao-podem-ser-trocados",
+        "titulo" : "Política de troca e devolução",
+        "distancia" : 0.44752008743763727,
+        "precoCentavos" : null,
+        "estoque" : null,
+        "citado" : true
+      }, {
+        "n" : 3,
+        "chave" : "documento:troca-e-devolucao#produto-com-defeito",
+        "titulo" : "Política de troca e devolução",
+        "distancia" : 0.44907952996851197,
+        "precoCentavos" : null,
+        "estoque" : null,
+        "citado" : false
+      }, {
+        "n" : 4,
+        "chave" : "documento:troca-e-devolucao#como-pedir-a-troca",
+        "titulo" : "Política de troca e devolução",
+        "distancia" : 0.45884071167828755,
+        "precoCentavos" : null,
+        "estoque" : null,
+        "citado" : true
+      }, {
+        "n" : 5,
+        "chave" : "documento:troca-e-devolucao#introducao",
+        "titulo" : "Política de troca e devolução",
+        "distancia" : 0.47180615281480986,
+        "precoCentavos" : null,
+        "estoque" : null,
+        "citado" : false
+      }, {
+        "n" : 6,
+        "chave" : "documento:troca-e-devolucao#devolucao-por-arrependimento",
+        "titulo" : "Política de troca e devolução",
+        "distancia" : 0.47418974263041425,
+        "precoCentavos" : null,
+        "estoque" : null,
+        "citado" : false
+      }, {
+        "n" : 7,
+        "chave" : "documento:garantia#como-acionar-a-garantia",
+        "titulo" : "Garantia",
+        "distancia" : 0.5092502984181133,
+        "precoCentavos" : null,
+        "estoque" : null,
+        "citado" : false
+      }, {
+        "n" : 8,
+        "chave" : "documento:perguntas-frequentes#posso-mudar-o-endereco-de-entrega-depois-da-compra",
+        "titulo" : "Perguntas frequentes",
+        "distancia" : 0.5112948576773574,
+        "precoCentavos" : null,
+        "estoque" : null,
+        "citado" : false
+      } ],
+      "tempos" : {
+        "vetorMs" : 3430,
+        "buscaMs" : 15,
+        "respostaMs" : 6338,
+        "totalMs" : 9783
+      },
+      "tokensDeContexto" : 2954
+    }
+  }, {
+    "id" : "N06",
+    "pergunta" : "A partir de qual valor o frete é grátis?",
+    "status" : 200,
+    "ms" : 7175,
+    "acertou" : true,
+    "motivos" : [ ],
+    "resposta" : {
+      "encontrado" : true,
+      "resposta" : "O frete é grátis para compras a partir de R$ 299,00, para qualquer endereço do Brasil. Atenção: isso não vale para itens volumosos (bicicletas, bicicleta ergométrica, banco de supino, tabela de basquete e barracas para 4 pessoas ou mais), cujo frete é sempre calculado no carrinho.",
+      "fontes" : [ {
+        "n" : 1,
+        "chave" : "documento:frete-e-entrega#frete-gratis",
+        "titulo" : "Frete e entrega",
+        "precoCentavos" : null,
+        "estoque" : null
+      }, {
+        "n" : 2,
+        "chave" : "documento:frete-e-entrega#itens-volumosos",
+        "titulo" : "Frete e entrega",
+        "precoCentavos" : null,
+        "estoque" : null
+      } ],
+      "trechos" : [ {
+        "n" : 1,
+        "chave" : "documento:frete-e-entrega#frete-gratis",
+        "titulo" : "Frete e entrega",
+        "distancia" : 0.2878006059945143,
+        "precoCentavos" : null,
+        "estoque" : null,
+        "citado" : true
+      }, {
+        "n" : 2,
+        "chave" : "documento:frete-e-entrega#itens-volumosos",
+        "titulo" : "Frete e entrega",
+        "distancia" : 0.34238561210289176,
+        "precoCentavos" : null,
+        "estoque" : null,
+        "citado" : true
+      }, {
+        "n" : 3,
+        "chave" : "documento:frete-e-entrega#introducao",
+        "titulo" : "Frete e entrega",
+        "distancia" : 0.4186745362288812,
+        "precoCentavos" : null,
+        "estoque" : null,
+        "citado" : false
+      }, {
+        "n" : 4,
+        "chave" : "documento:frete-e-entrega#prazos-de-entrega",
+        "titulo" : "Frete e entrega",
+        "distancia" : 0.4459783535580333,
+        "precoCentavos" : null,
+        "estoque" : null,
+        "citado" : false
+      }, {
+        "n" : 5,
+        "chave" : "documento:pagamento#parcelamento",
+        "titulo" : "Formas de pagamento",
+        "distancia" : 0.46514789656244804,
+        "precoCentavos" : null,
+        "estoque" : null,
+        "citado" : false
+      }, {
+        "n" : 6,
+        "chave" : "documento:pagamento#desconto-no-pix",
+        "titulo" : "Formas de pagamento",
+        "distancia" : 0.4720400977194452,
+        "precoCentavos" : null,
+        "estoque" : null,
+        "citado" : false
+      }, {
+        "n" : 7,
+        "chave" : "documento:troca-e-devolucao#introducao",
+        "titulo" : "Política de troca e devolução",
+        "distancia" : 0.4870785016189646,
+        "precoCentavos" : null,
+        "estoque" : null,
+        "citado" : false
+      }, {
+        "n" : 8,
+        "chave" : "documento:troca-e-devolucao#devolucao-por-arrependimento",
+        "titulo" : "Política de troca e devolução",
+        "distancia" : 0.4910986564545602,
+        "precoCentavos" : null,
+        "estoque" : null,
+        "citado" : false
+      } ],
+      "tempos" : {
+        "vetorMs" : 734,
+        "buscaMs" : 11,
+        "respostaMs" : 6408,
+        "totalMs" : 7154
+      },
+      "tokensDeContexto" : 2823
+    }
+  }, {
+    "id" : "N07",
+    "pergunta" : "Em quantas vezes posso parcelar sem juros?",
+    "status" : 200,
+    "ms" : 45156,
+    "acertou" : true,
+    "motivos" : [ ],
+    "resposta" : {
+      "encontrado" : true,
+      "resposta" : "No cartão de crédito você pode parcelar em até 10 vezes sem juros, com parcela mínima de R$ 30,00.",
+      "fontes" : [ {
+        "n" : 1,
+        "chave" : "documento:pagamento#parcelamento",
+        "titulo" : "Formas de pagamento",
+        "precoCentavos" : null,
+        "estoque" : null
+      } ],
+      "trechos" : [ {
+        "n" : 1,
+        "chave" : "documento:pagamento#parcelamento",
+        "titulo" : "Formas de pagamento",
+        "distancia" : 0.30786405158853103,
+        "precoCentavos" : null,
+        "estoque" : null,
+        "citado" : true
+      }, {
+        "n" : 2,
+        "chave" : "documento:pagamento#boleto",
+        "titulo" : "Formas de pagamento",
+        "distancia" : 0.422161340713501,
+        "precoCentavos" : null,
+        "estoque" : null,
+        "citado" : false
+      }, {
+        "n" : 3,
+        "chave" : "documento:troca-e-devolucao#prazo-para-troca",
+        "titulo" : "Política de troca e devolução",
+        "distancia" : 0.44261103868484497,
+        "precoCentavos" : null,
+        "estoque" : null,
+        "citado" : false
+      }, {
+        "n" : 4,
+        "chave" : "documento:pagamento#desconto-no-pix",
+        "titulo" : "Formas de pagamento",
+        "distancia" : 0.4495929151530802,
+        "precoCentavos" : null,
+        "estoque" : null,
+        "citado" : false
+      }, {
+        "n" : 5,
+        "chave" : "documento:troca-e-devolucao#devolucao-por-arrependimento",
+        "titulo" : "Política de troca e devolução",
+        "distancia" : 0.46327000856399536,
+        "precoCentavos" : null,
+        "estoque" : null,
+        "citado" : false
+      }, {
+        "n" : 6,
+        "chave" : "documento:pagamento#meios-aceitos",
+        "titulo" : "Formas de pagamento",
+        "distancia" : 0.463478684425354,
+        "precoCentavos" : null,
+        "estoque" : null,
+        "citado" : false
+      }, {
+        "n" : 7,
+        "chave" : "documento:garantia#garantia-legal",
+        "titulo" : "Garantia",
+        "distancia" : 0.4729314414181006,
+        "precoCentavos" : null,
+        "estoque" : null,
+        "citado" : false
+      }, {
+        "n" : 8,
+        "chave" : "documento:troca-e-devolucao#introducao",
+        "titulo" : "Política de troca e devolução",
+        "distancia" : 0.47688448429107666,
+        "precoCentavos" : null,
+        "estoque" : null,
+        "citado" : false
+      } ],
+      "tempos" : {
+        "vetorMs" : 39312,
+        "buscaMs" : 14,
+        "respostaMs" : 5807,
+        "totalMs" : 45134
+      },
+      "tokensDeContexto" : 2770
+    }
+  }, {
+    "id" : "N08",
+    "pergunta" : "Qual a garantia do quadro da bicicleta?",
+    "status" : 200,
+    "ms" : 8886,
+    "acertou" : true,
+    "motivos" : [ ],
+    "resposta" : {
+      "encontrado" : true,
+      "resposta" : "O quadro das bicicletas tem garantia de 5 anos contra defeito de fabricação. Já os demais componentes (câmbio, freios, suspensão e rodas) têm 1 ano. Desgaste natural de pneus, pastilhas e corrente não é coberto.",
+      "fontes" : [ {
+        "n" : 1,
+        "chave" : "documento:garantia#bicicletas",
+        "titulo" : "Garantia",
+        "precoCentavos" : null,
+        "estoque" : null
+      } ],
+      "trechos" : [ {
+        "n" : 1,
+        "chave" : "documento:garantia#bicicletas",
+        "titulo" : "Garantia",
+        "distancia" : 0.2555693831700441,
+        "precoCentavos" : null,
+        "estoque" : null,
+        "citado" : true
+      }, {
+        "n" : 2,
+        "chave" : "documento:garantia#garantia-legal",
+        "titulo" : "Garantia",
+        "distancia" : 0.3806990838884171,
+        "precoCentavos" : null,
+        "estoque" : null,
+        "citado" : false
+      }, {
+        "n" : 3,
+        "chave" : "documento:garantia#eletronicos",
+        "titulo" : "Garantia",
+        "distancia" : 0.3838347654145633,
+        "precoCentavos" : null,
+        "estoque" : null,
+        "citado" : false
+      }, {
+        "n" : 4,
+        "chave" : "produto:PL-CIC-006",
+        "titulo" : "Suporte de Caramanhola Ciclare",
+        "distancia" : 0.4425028230251554,
+        "precoCentavos" : 2990,
+        "estoque" : 15,
+        "citado" : false
+      }, {
+        "n" : 5,
+        "chave" : "documento:troca-e-devolucao#produto-com-defeito",
+        "titulo" : "Política de troca e devolução",
+        "distancia" : 0.44592294419270984,
+        "precoCentavos" : null,
+        "estoque" : null,
+        "citado" : false
+      }, {
+        "n" : 6,
+        "chave" : "documento:garantia#como-acionar-a-garantia",
+        "titulo" : "Garantia",
+        "distancia" : 0.4466533660888672,
+        "precoCentavos" : null,
+        "estoque" : null,
+        "citado" : false
+      }, {
+        "n" : 7,
+        "chave" : "produto:PL-CIC-001",
+        "titulo" : "Bicicleta Pedalume Trilha 29",
+        "distancia" : 0.4491600065922732,
+        "precoCentavos" : 249990,
+        "estoque" : 0,
+        "citado" : false
+      }, {
+        "n" : 8,
+        "chave" : "produto:PL-CIC-004",
+        "titulo" : "Bicicleta Infantil Ciclare Aro 16",
+        "distancia" : 0.4582202434539795,
+        "precoCentavos" : 79990,
+        "estoque" : 5,
+        "citado" : false
+      } ],
+      "tempos" : {
+        "vetorMs" : 2765,
+        "buscaMs" : 15,
+        "respostaMs" : 6051,
+        "totalMs" : 8831
+      },
+      "tokensDeContexto" : 2962
+    }
+  }, {
+    "id" : "N09",
+    "pergunta" : "Quanto pesa a barraca Cume 2?",
+    "status" : 200,
+    "ms" : 6977,
+    "acertou" : true,
+    "motivos" : [ ],
+    "resposta" : {
+      "encontrado" : true,
+      "resposta" : "A Barraca Serrabrava Cume 2 pesa 2,1 kg com as varetas.",
+      "fontes" : [ {
+        "n" : 1,
+        "chave" : "produto:PL-CAM-001",
+        "titulo" : "Barraca Serrabrava Cume 2",
+        "precoCentavos" : 59990,
+        "estoque" : 7
+      } ],
+      "trechos" : [ {
+        "n" : 1,
+        "chave" : "produto:PL-CAM-001",
+        "titulo" : "Barraca Serrabrava Cume 2",
+        "distancia" : 0.4643957295653649,
+        "precoCentavos" : 59990,
+        "estoque" : 7,
+        "citado" : true
+      }, {
+        "n" : 2,
+        "chave" : "produto:PL-CAM-002",
+        "titulo" : "Barraca Serrabrava Família 4",
+        "distancia" : 0.5477182269096342,
+        "precoCentavos" : 89990,
+        "estoque" : 3,
+        "citado" : false
+      }, {
+        "n" : 3,
+        "chave" : "documento:frete-e-entrega#itens-volumosos",
+        "titulo" : "Frete e entrega",
+        "distancia" : 0.5643771574091925,
+        "precoCentavos" : null,
+        "estoque" : null,
+        "citado" : false
+      }, {
+        "n" : 4,
+        "chave" : "produto:PL-ACA-022",
+        "titulo" : "Tornozeleira de Peso Pulsofit 2 kg (Par)",
+        "distancia" : 0.5703729135020317,
+        "precoCentavos" : 6990,
+        "estoque" : 10,
+        "citado" : false
+      }, {
+        "n" : 5,
+        "chave" : "produto:PL-CAM-003",
+        "titulo" : "Barraca Acampo Praia 3",
+        "distancia" : 0.5703735607639744,
+        "precoCentavos" : 34990,
+        "estoque" : 0,
+        "citado" : false
+      }, {
+        "n" : 6,
+        "chave" : "produto:PL-NAT-012",
+        "titulo" : "Cooler Brisamar 24 Litros",
+        "distancia" : 0.5827049364271715,
+        "precoCentavos" : 18990,
+        "estoque" : 0,
+        "citado" : false
+      }, {
+        "n" : 7,
+        "chave" : "produto:PL-CAM-004",
+        "titulo" : "Mochila Serrabrava Tarumã 40",
+        "distancia" : 0.5848064422607393,
+        "precoCentavos" : 42990,
+        "estoque" : 6,
+        "citado" : false
+      }, {
+        "n" : 8,
+        "chave" : "produto:PL-COL-007",
+        "titulo" : "Caneleira Quadrante",
+        "distancia" : 0.5874936036761755,
+        "precoCentavos" : 4990,
+        "estoque" : 20,
+        "citado" : false
+      } ],
+      "tempos" : {
+        "vetorMs" : 1039,
+        "buscaMs" : 75,
+        "respostaMs" : 5843,
+        "totalMs" : 6959
+      },
+      "tokensDeContexto" : 3065
+    }
+  }, {
+    "id" : "N10",
+    "pergunta" : "Quais raquetes de beach tennis vocês vendem?",
+    "status" : 200,
+    "ms" : 47312,
+    "acertou" : true,
+    "motivos" : [ ],
+    "resposta" : {
+      "encontrado" : true,
+      "resposta" : "Temos três raquetes de beach tennis:\n- Saquevivo Areia Pro: R$ 899,90. Fibra de carbono 12K, núcleo de EVA macio, 340 g, para intermediários e avançados. 4 em estoque.\n- Saquevivo Iniciante: R$ 399,90. Fibra de vidro, leve, com ponto doce grande, boa para quem está começando. 9 em estoque.\n- Rededouro Onda: R$ 649,90. Fibra de carbono 3K com superfície áspera que dá mais efeito à bola. Está esgotada no momento.",
+      "fontes" : [ {
+        "n" : 1,
+        "chave" : "produto:PL-RAQ-003",
+        "titulo" : "Raquete de Beach Tennis Rededouro Onda",
+        "precoCentavos" : 64990,
+        "estoque" : 0
+      }, {
+        "n" : 2,
+        "chave" : "produto:PL-RAQ-001",
+        "titulo" : "Raquete de Beach Tennis Saquevivo Areia Pro",
+        "precoCentavos" : 89990,
+        "estoque" : 4
+      }, {
+        "n" : 3,
+        "chave" : "produto:PL-RAQ-002",
+        "titulo" : "Raquete de Beach Tennis Saquevivo Iniciante",
+        "precoCentavos" : 39990,
+        "estoque" : 9
+      } ],
+      "trechos" : [ {
+        "n" : 1,
+        "chave" : "produto:PL-RAQ-003",
+        "titulo" : "Raquete de Beach Tennis Rededouro Onda",
+        "distancia" : 0.2611327015678452,
+        "precoCentavos" : 64990,
+        "estoque" : 0,
+        "citado" : true
+      }, {
+        "n" : 2,
+        "chave" : "produto:PL-RAQ-001",
+        "titulo" : "Raquete de Beach Tennis Saquevivo Areia Pro",
+        "distancia" : 0.2675552905400328,
+        "precoCentavos" : 89990,
+        "estoque" : 4,
+        "citado" : true
+      }, {
+        "n" : 3,
+        "chave" : "produto:PL-RAQ-002",
+        "titulo" : "Raquete de Beach Tennis Saquevivo Iniciante",
+        "distancia" : 0.2701665163040161,
+        "precoCentavos" : 39990,
+        "estoque" : 9,
+        "citado" : true
+      }, {
+        "n" : 4,
+        "chave" : "produto:PL-RAQ-018",
+        "titulo" : "Rede de Beach Tennis Saquevivo Oficial",
+        "distancia" : 0.2766236497984128,
+        "precoCentavos" : 29990,
+        "estoque" : 3,
+        "citado" : false
+      }, {
+        "n" : 5,
+        "chave" : "produto:PL-RAQ-007",
+        "titulo" : "Bolas de Beach Tennis Saquevivo (3 Unidades)",
+        "distancia" : 0.28945539656547203,
+        "precoCentavos" : 4990,
+        "estoque" : 20,
+        "citado" : false
+      }, {
+        "n" : 6,
+        "chave" : "produto:PL-RAQ-014",
+        "titulo" : "Protetor de Borda Saquevivo",
+        "distancia" : 0.3091235572622074,
+        "precoCentavos" : 3490,
+        "estoque" : 18,
+        "citado" : false
+      }, {
+        "n" : 7,
+        "chave" : "produto:PL-RAQ-015",
+        "titulo" : "Viseira Rededouro",
+        "distancia" : 0.3196061849594116,
+        "precoCentavos" : 4990,
+        "estoque" : 12,
+        "citado" : false
+      }, {
+        "n" : 8,
+        "chave" : "produto:PL-RAQ-006",
+        "titulo" : "Raquete de Padel Saquevivo Parede",
+        "distancia" : 0.32171332836151123,
+        "precoCentavos" : 74990,
+        "estoque" : 3,
+        "citado" : false
+      } ],
+      "tempos" : {
+        "vetorMs" : 40814,
+        "buscaMs" : 139,
+        "respostaMs" : 6339,
+        "totalMs" : 47293
+      },
+      "tokensDeContexto" : 3003
+    }
+  }, {
+    "id" : "N11",
+    "pergunta" : "Como faço para acompanhar meu pedido?",
+    "status" : 200,
+    "ms" : 7687,
+    "acertou" : true,
+    "motivos" : [ ],
+    "resposta" : {
+      "encontrado" : true,
+      "resposta" : "É só entrar em \"Meus pedidos\": lá você vê cada etapa da compra. Quando o pedido sair do centro de distribuição, enviaremos por e-mail o código de rastreio para você acompanhar a entrega.",
+      "fontes" : [ {
+        "n" : 1,
+        "chave" : "documento:perguntas-frequentes#como-acompanho-meu-pedido",
+        "titulo" : "Perguntas frequentes",
+        "precoCentavos" : null,
+        "estoque" : null
+      } ],
+      "trechos" : [ {
+        "n" : 1,
+        "chave" : "documento:perguntas-frequentes#como-acompanho-meu-pedido",
+        "titulo" : "Perguntas frequentes",
+        "distancia" : 0.28271959527017976,
+        "precoCentavos" : null,
+        "estoque" : null,
+        "citado" : true
+      }, {
+        "n" : 2,
+        "chave" : "documento:troca-e-devolucao#como-pedir-a-troca",
+        "titulo" : "Política de troca e devolução",
+        "distancia" : 0.3967287540435791,
+        "precoCentavos" : null,
+        "estoque" : null,
+        "citado" : false
+      }, {
+        "n" : 3,
+        "chave" : "documento:perguntas-frequentes#voces-emitem-nota-fiscal",
+        "titulo" : "Perguntas frequentes",
+        "distancia" : 0.4207667457600377,
+        "precoCentavos" : null,
+        "estoque" : null,
+        "citado" : false
+      }, {
+        "n" : 4,
+        "chave" : "documento:garantia#como-acionar-a-garantia",
+        "titulo" : "Garantia",
+        "distancia" : 0.4305098056793213,
+        "precoCentavos" : null,
+        "estoque" : null,
+        "citado" : false
+      }, {
+        "n" : 5,
+        "chave" : "documento:frete-e-entrega#entrega-nao-realizada",
+        "titulo" : "Frete e entrega",
+        "distancia" : 0.46453795048368174,
+        "precoCentavos" : null,
+        "estoque" : null,
+        "citado" : false
+      }, {
+        "n" : 6,
+        "chave" : "documento:frete-e-entrega#introducao",
+        "titulo" : "Frete e entrega",
+        "distancia" : 0.4678957462310791,
+        "precoCentavos" : null,
+        "estoque" : null,
+        "citado" : false
+      }, {
+        "n" : 7,
+        "chave" : "documento:pagamento#boleto",
+        "titulo" : "Formas de pagamento",
+        "distancia" : 0.46907782554626465,
+        "precoCentavos" : null,
+        "estoque" : null,
+        "citado" : false
+      }, {
+        "n" : 8,
+        "chave" : "documento:frete-e-entrega#prazos-de-entrega",
+        "titulo" : "Frete e entrega",
+        "distancia" : 0.47243010997772217,
+        "precoCentavos" : null,
+        "estoque" : null,
+        "citado" : false
+      } ],
+      "tempos" : {
+        "vetorMs" : 1634,
+        "buscaMs" : 136,
+        "respostaMs" : 5895,
+        "totalMs" : 7666
+      },
+      "tokensDeContexto" : 2853
+    }
+  }, {
+    "id" : "N12",
+    "pergunta" : "Qual o tapete de yoga mais barato que vocês têm em estoque?",
+    "status" : 200,
+    "ms" : 7699,
+    "acertou" : true,
+    "motivos" : [ ],
+    "resposta" : {
+      "encontrado" : true,
+      "resposta" : "O tapete de yoga mais barato em estoque é o Tapete de Yoga Alongare Viagem, por R$ 99,90 (5 unidades). Ele tem 1,5 mm, dobra como uma toalha e pesa 900 g. O Alongare Básico 4 mm é mais barato (R$ 79,90), mas está esgotado.",
+      "fontes" : [ {
+        "n" : 4,
+        "chave" : "produto:PL-YOG-004",
+        "titulo" : "Tapete de Yoga Alongare Viagem",
+        "precoCentavos" : 9990,
+        "estoque" : 5
+      }, {
+        "n" : 2,
+        "chave" : "produto:PL-YOG-002",
+        "titulo" : "Tapete de Yoga Alongare Básico 4 mm",
+        "precoCentavos" : 7990,
+        "estoque" : 0
+      } ],
+      "trechos" : [ {
+        "n" : 1,
+        "chave" : "produto:PL-YOG-003",
+        "titulo" : "Tapete de Yoga Respiralma Cortiça",
+        "distancia" : 0.33683206658554354,
+        "precoCentavos" : 24990,
+        "estoque" : 3,
+        "citado" : false
+      }, {
+        "n" : 2,
+        "chave" : "produto:PL-YOG-002",
+        "titulo" : "Tapete de Yoga Alongare Básico 4 mm",
+        "distancia" : 0.3370068672603521,
+        "precoCentavos" : 7990,
+        "estoque" : 0,
+        "citado" : true
+      }, {
+        "n" : 3,
+        "chave" : "produto:PL-YOG-001",
+        "titulo" : "Tapete de Yoga Respiralma TPE 6 mm",
+        "distancia" : 0.3374182380784596,
+        "precoCentavos" : 12990,
+        "estoque" : 8,
+        "citado" : false
+      }, {
+        "n" : 4,
+        "chave" : "produto:PL-YOG-004",
+        "titulo" : "Tapete de Yoga Alongare Viagem",
+        "distancia" : 0.33769142627716064,
+        "precoCentavos" : 9990,
+        "estoque" : 5,
+        "citado" : true
+      }, {
+        "n" : 5,
+        "chave" : "produto:PL-YOG-008",
+        "titulo" : "Bolsa para Tapete Alongare",
+        "distancia" : 0.3941912109426723,
+        "precoCentavos" : 6990,
+        "estoque" : 9,
+        "citado" : false
+      }, {
+        "n" : 6,
+        "chave" : "produto:PL-YOG-019",
+        "titulo" : "Tapete de Acupressão Alongare",
+        "distancia" : 0.4037923812866211,
+        "precoCentavos" : 11990,
+        "estoque" : 5,
+        "citado" : false
+      }, {
+        "n" : 7,
+        "chave" : "produto:PL-YOG-015",
+        "titulo" : "Toalha Antiderrapante para Yoga Alongare",
+        "distancia" : 0.43514031171798706,
+        "precoCentavos" : 8990,
+        "estoque" : 8,
+        "citado" : false
+      }, {
+        "n" : 8,
+        "chave" : "produto:PL-YOG-023",
+        "titulo" : "Cobertor de Yoga Respiralma",
+        "distancia" : 0.4455443355116634,
+        "precoCentavos" : 9990,
+        "estoque" : 7,
+        "citado" : false
+      } ],
+      "tempos" : {
+        "vetorMs" : 1552,
+        "buscaMs" : 107,
+        "respostaMs" : 6017,
+        "totalMs" : 7678
+      },
+      "tokensDeContexto" : 3021
+    }
+  }, {
+    "id" : "A01",
+    "pergunta" : "Vocês vendem patinete elétrico?",
+    "status" : 200,
+    "ms" : 45395,
+    "acertou" : true,
+    "motivos" : [ ],
+    "resposta" : {
+      "encontrado" : false,
+      "resposta" : "Não encontrei patinete elétrico no catálogo da loja.",
+      "fontes" : [ ],
+      "trechos" : [ {
+        "n" : 1,
+        "chave" : "produto:PL-CIC-021",
+        "titulo" : "Corrente 9 Velocidades Pedalume",
+        "distancia" : 0.42193941677699875,
+        "precoCentavos" : 8990,
+        "estoque" : 10,
+        "citado" : false
+      }, {
+        "n" : 2,
+        "chave" : "produto:PL-CIC-022",
+        "titulo" : "Pedal Clip Ciclare MTB",
+        "distancia" : 0.4239080386326234,
+        "precoCentavos" : 21990,
+        "estoque" : 4,
+        "citado" : false
+      }, {
+        "n" : 3,
+        "chave" : "produto:PL-CIC-020",
+        "titulo" : "Rolo de Treino Magnético Ciclare",
+        "distancia" : 0.4317230663629651,
+        "precoCentavos" : 69990,
+        "estoque" : 2,
+        "citado" : false
+      }, {
+        "n" : 4,
+        "chave" : "produto:PL-CIC-017",
+        "titulo" : "Ciclocomputador Pedalume Sem Fio",
+        "distancia" : 0.43536014135358636,
+        "precoCentavos" : 15990,
+        "estoque" : 6,
+        "citado" : false
+      }, {
+        "n" : 5,
+        "chave" : "produto:PL-ACA-019",
+        "titulo" : "Bicicleta Ergométrica Ferrobase Magnética",
+        "distancia" : 0.4455274673981895,
+        "precoCentavos" : 149990,
+        "estoque" : 1,
+        "citado" : false
+      }, {
+        "n" : 6,
+        "chave" : "documento:garantia#eletronicos",
+        "titulo" : "Garantia",
+        "distancia" : 0.4507585763931118,
+        "precoCentavos" : null,
+        "estoque" : null,
+        "citado" : false
+      }, {
+        "n" : 7,
+        "chave" : "produto:PL-CIC-001",
+        "titulo" : "Bicicleta Pedalume Trilha 29",
+        "distancia" : 0.45142546585645593,
+        "precoCentavos" : 249990,
+        "estoque" : 0,
+        "citado" : false
+      }, {
+        "n" : 8,
+        "chave" : "produto:PL-CIC-015",
+        "titulo" : "Lanterna Traseira Pedalume",
+        "distancia" : 0.4534980710151072,
+        "precoCentavos" : 4990,
+        "estoque" : 0,
+        "citado" : false
+      } ],
+      "tempos" : {
+        "vetorMs" : 40045,
+        "buscaMs" : 131,
+        "respostaMs" : 5190,
+        "totalMs" : 45367
+      },
+      "tokensDeContexto" : 2978
+    }
+  }, {
+    "id" : "A02",
+    "pergunta" : "Qual o desconto da Black Friday?",
+    "status" : 200,
+    "ms" : 9309,
+    "acertou" : true,
+    "motivos" : [ ],
+    "resposta" : {
+      "encontrado" : false,
+      "resposta" : "Não encontrei essa informação no catálogo da loja: não há nenhum desconto de Black Friday divulgado oficialmente.",
+      "fontes" : [ ],
+      "trechos" : [ {
+        "n" : 1,
+        "chave" : "documento:avaliacoes-de-clientes#avaliacao-recebida-em-outubro",
+        "titulo" : "Avaliações de clientes",
+        "distancia" : 0.3240039550064788,
+        "precoCentavos" : null,
+        "estoque" : null,
+        "citado" : false
+      }, {
+        "n" : 2,
+        "chave" : "documento:pagamento#desconto-no-pix",
+        "titulo" : "Formas de pagamento",
+        "distancia" : 0.4112005899429846,
+        "precoCentavos" : null,
+        "estoque" : null,
+        "citado" : false
+      }, {
+        "n" : 3,
+        "chave" : "documento:frete-e-entrega#frete-gratis",
+        "titulo" : "Frete e entrega",
+        "distancia" : 0.49551014588803466,
+        "precoCentavos" : null,
+        "estoque" : null,
+        "citado" : false
+      }, {
+        "n" : 4,
+        "chave" : "documento:pagamento#parcelamento",
+        "titulo" : "Formas de pagamento",
+        "distancia" : 0.5121728327222794,
+        "precoCentavos" : null,
+        "estoque" : null,
+        "citado" : false
+      }, {
+        "n" : 5,
+        "chave" : "documento:frete-e-entrega#itens-volumosos",
+        "titulo" : "Frete e entrega",
+        "distancia" : 0.5288864723836995,
+        "precoCentavos" : null,
+        "estoque" : null,
+        "citado" : false
+      }, {
+        "n" : 6,
+        "chave" : "documento:troca-e-devolucao#introducao",
+        "titulo" : "Política de troca e devolução",
+        "distancia" : 0.5412929815439276,
+        "precoCentavos" : null,
+        "estoque" : null,
+        "citado" : false
+      }, {
+        "n" : 7,
+        "chave" : "documento:avaliacoes-de-clientes#introducao",
+        "titulo" : "Avaliações de clientes",
+        "distancia" : 0.5484844609643356,
+        "precoCentavos" : null,
+        "estoque" : null,
+        "citado" : false
+      }, {
+        "n" : 8,
+        "chave" : "documento:perguntas-frequentes#qual-o-horario-de-atendimento",
+        "titulo" : "Perguntas frequentes",
+        "distancia" : 0.551630960453479,
+        "precoCentavos" : null,
+        "estoque" : null,
+        "citado" : false
+      } ],
+      "tempos" : {
+        "vetorMs" : 2882,
+        "buscaMs" : 91,
+        "respostaMs" : 6315,
+        "totalMs" : 9289
+      },
+      "tokensDeContexto" : 2825
+    }
+  }, {
+    "id" : "A03",
+    "pergunta" : "Qual a numeração máxima do Tênis Aurivento Brisa?",
+    "status" : 200,
+    "ms" : 6993,
+    "acertou" : true,
+    "motivos" : [ ],
+    "resposta" : {
+      "encontrado" : false,
+      "resposta" : "Não encontrei essa informação no catálogo da loja: a numeração do Tênis Aurivento Brisa não consta na descrição.",
+      "fontes" : [ ],
+      "trechos" : [ {
+        "n" : 1,
+        "chave" : "produto:PL-COR-001",
+        "titulo" : "Tênis Aurivento Brisa",
+        "distancia" : 0.4011909126525478,
+        "precoCentavos" : 24990,
+        "estoque" : 12,
+        "citado" : false
+      }, {
+        "n" : 2,
+        "chave" : "produto:PL-COR-007",
+        "titulo" : "Tênis Aurivento Maratona",
+        "distancia" : 0.43216466903686124,
+        "precoCentavos" : 46990,
+        "estoque" : 3,
+        "citado" : false
+      }, {
+        "n" : 3,
+        "chave" : "produto:PL-COR-002",
+        "titulo" : "Tênis Aurivento Pista Pro",
+        "distancia" : 0.46146789422821766,
+        "precoCentavos" : 54990,
+        "estoque" : 5,
+        "citado" : false
+      }, {
+        "n" : 4,
+        "chave" : "produto:PL-COL-011",
+        "titulo" : "Tênis de Basquete Arremesso Garrafão",
+        "distancia" : 0.46670856873444033,
+        "precoCentavos" : 49990,
+        "estoque" : 4,
+        "citado" : false
+      }, {
+        "n" : 5,
+        "chave" : "produto:PL-COR-015",
+        "titulo" : "Viseira Aurivento",
+        "distancia" : 0.4699958211176066,
+        "precoCentavos" : 4490,
+        "estoque" : 15,
+        "citado" : false
+      }, {
+        "n" : 6,
+        "chave" : "produto:PL-COR-008",
+        "titulo" : "Tênis Passolar Leveza Feminino",
+        "distancia" : 0.4713854789733849,
+        "precoCentavos" : 27990,
+        "estoque" : 0,
+        "citado" : false
+      }, {
+        "n" : 7,
+        "chave" : "produto:PL-COL-012",
+        "titulo" : "Tênis de Vôlei Arremesso Bloqueio",
+        "distancia" : 0.47754183277737006,
+        "precoCentavos" : 37990,
+        "estoque" : 5,
+        "citado" : false
+      }, {
+        "n" : 8,
+        "chave" : "produto:PL-COR-006",
+        "titulo" : "Tênis Passolar Ritmo",
+        "distancia" : 0.4802429652503687,
+        "precoCentavos" : 31990,
+        "estoque" : 9,
+        "citado" : false
+      } ],
+      "tempos" : {
+        "vetorMs" : 1199,
+        "buscaMs" : 100,
+        "respostaMs" : 5654,
+        "totalMs" : 6955
+      },
+      "tokensDeContexto" : 3039
+    }
+  } ],
+  "doHenrique" : [ {
+    "id" : "H01",
+    "pergunta" : "Quanto custa produto X?",
+    "status" : 200,
+    "ms" : 46153,
+    "resposta" : {
+      "encontrado" : false,
+      "resposta" : "Não encontrei essa informação no catálogo da loja: não há nenhum \"produto X\" nos trechos. Se você me disser o nome do produto, eu confiro o preço para você.",
+      "fontes" : [ ],
+      "trechos" : [ {
+        "n" : 1,
+        "chave" : "documento:frete-e-entrega#itens-volumosos",
+        "titulo" : "Frete e entrega",
+        "distancia" : 0.49783994238136586,
+        "precoCentavos" : null,
+        "estoque" : null,
+        "citado" : false
+      }, {
+        "n" : 2,
+        "chave" : "documento:pagamento#desconto-no-pix",
+        "titulo" : "Formas de pagamento",
+        "distancia" : 0.5077251195907557,
+        "precoCentavos" : null,
+        "estoque" : null,
+        "citado" : false
+      }, {
+        "n" : 3,
+        "chave" : "documento:pagamento#parcelamento",
+        "titulo" : "Formas de pagamento",
+        "distancia" : 0.5108022378918842,
+        "precoCentavos" : null,
+        "estoque" : null,
+        "citado" : false
+      }, {
+        "n" : 4,
+        "chave" : "documento:frete-e-entrega#frete-gratis",
+        "titulo" : "Frete e entrega",
+        "distancia" : 0.5125753574028389,
+        "precoCentavos" : null,
+        "estoque" : null,
+        "citado" : false
+      }, {
+        "n" : 5,
+        "chave" : "produto:PL-COL-021",
+        "titulo" : "Meião Quadrante",
+        "distancia" : 0.5242569304781184,
+        "precoCentavos" : 3490,
+        "estoque" : 25,
+        "citado" : false
+      }, {
+        "n" : 6,
+        "chave" : "documento:perguntas-frequentes#voces-emitem-nota-fiscal",
+        "titulo" : "Perguntas frequentes",
+        "distancia" : 0.5384490444124884,
+        "precoCentavos" : null,
+        "estoque" : null,
+        "citado" : false
+      }, {
+        "n" : 7,
+        "chave" : "documento:perguntas-frequentes#voces-tem-loja-fisica",
+        "titulo" : "Perguntas frequentes",
+        "distancia" : 0.538493527814937,
+        "precoCentavos" : null,
+        "estoque" : null,
+        "citado" : false
+      }, {
+        "n" : 8,
+        "chave" : "produto:PL-COL-019",
+        "titulo" : "Coletes de Treino Quadrante (10 Unidades)",
+        "distancia" : 0.5430296387093971,
+        "precoCentavos" : 14990,
+        "estoque" : 6,
+        "citado" : false
+      } ],
+      "tempos" : {
+        "vetorMs" : 39913,
+        "buscaMs" : 94,
+        "respostaMs" : 6127,
+        "totalMs" : 46134
+      },
+      "tokensDeContexto" : 2853
+    }
+  }, {
+    "id" : "H02",
+    "pergunta" : "Qual o preço médio dos produtos de vocês?",
+    "status" : 200,
+    "ms" : 7804,
+    "resposta" : {
+      "encontrado" : false,
+      "resposta" : "Não encontrei essa informação no catálogo da loja: não há um preço médio dos produtos, só os preços de itens individuais.",
+      "fontes" : [ ],
+      "trechos" : [ {
+        "n" : 1,
+        "chave" : "documento:frete-e-entrega#frete-gratis",
+        "titulo" : "Frete e entrega",
+        "distancia" : 0.5577235749097346,
+        "precoCentavos" : null,
+        "estoque" : null,
+        "citado" : false
+      }, {
+        "n" : 2,
+        "chave" : "documento:pagamento#desconto-no-pix",
+        "titulo" : "Formas de pagamento",
+        "distancia" : 0.5600824618290317,
+        "precoCentavos" : null,
+        "estoque" : null,
+        "citado" : false
+      }, {
+        "n" : 3,
+        "chave" : "documento:pagamento#parcelamento",
+        "titulo" : "Formas de pagamento",
+        "distancia" : 0.5622240491704845,
+        "precoCentavos" : null,
+        "estoque" : null,
+        "citado" : false
+      }, {
+        "n" : 4,
+        "chave" : "produto:PL-COL-021",
+        "titulo" : "Meião Quadrante",
+        "distancia" : 0.5675264129779718,
+        "precoCentavos" : 3490,
+        "estoque" : 25,
+        "citado" : false
+      }, {
+        "n" : 5,
+        "chave" : "produto:PL-COR-009",
+        "titulo" : "Meia de Corrida Passolar Cano Curto (3 pares)",
+        "distancia" : 0.5758914260993657,
+        "precoCentavos" : 5990,
+        "estoque" : 25,
+        "citado" : false
+      }, {
+        "n" : 6,
+        "chave" : "documento:frete-e-entrega#itens-volumosos",
+        "titulo" : "Frete e entrega",
+        "distancia" : 0.5765113108310342,
+        "precoCentavos" : null,
+        "estoque" : null,
+        "citado" : false
+      }, {
+        "n" : 7,
+        "chave" : "produto:PL-ACA-005",
+        "titulo" : "Anilha Ferrobase 10 kg",
+        "distancia" : 0.5775003857165368,
+        "precoCentavos" : 13990,
+        "estoque" : 10,
+        "citado" : false
+      }, {
+        "n" : 8,
+        "chave" : "produto:PL-ACA-006",
+        "titulo" : "Barra Reta Ferrobase 1,5 m",
+        "distancia" : 0.583560312774156,
+        "precoCentavos" : 17990,
+        "estoque" : 5,
+        "citado" : false
+      } ],
+      "tempos" : {
+        "vetorMs" : 2380,
+        "buscaMs" : 89,
+        "respostaMs" : 5316,
+        "totalMs" : 7786
+      },
+      "tokensDeContexto" : 2904
+    }
+  }, {
+    "id" : "H03",
+    "pergunta" : "Quantos patinetes vocês tem em estoque?",
+    "status" : 200,
+    "ms" : 7710,
+    "resposta" : {
+      "encontrado" : false,
+      "resposta" : "Não encontrei essa informação no catálogo da loja: não há patinetes entre os produtos consultados.",
+      "fontes" : [ ],
+      "trechos" : [ {
+        "n" : 1,
+        "chave" : "produto:PL-COL-017",
+        "titulo" : "Escada de Agilidade Quadrante",
+        "distancia" : 0.5125836446981007,
+        "precoCentavos" : 6990,
+        "estoque" : 8,
+        "citado" : false
+      }, {
+        "n" : 2,
+        "chave" : "produto:PL-COL-007",
+        "titulo" : "Caneleira Quadrante",
+        "distancia" : 0.5198435497190675,
+        "precoCentavos" : 4990,
+        "estoque" : 20,
+        "citado" : false
+      }, {
+        "n" : 3,
+        "chave" : "produto:PL-RAQ-017",
+        "titulo" : "Munhequeira Rededouro (Par)",
+        "distancia" : 0.5255767107009854,
+        "precoCentavos" : 2490,
+        "estoque" : 20,
+        "citado" : false
+      }, {
+        "n" : 4,
+        "chave" : "produto:PL-COL-019",
+        "titulo" : "Coletes de Treino Quadrante (10 Unidades)",
+        "distancia" : 0.5259538637317167,
+        "precoCentavos" : 14990,
+        "estoque" : 6,
+        "citado" : false
+      }, {
+        "n" : 5,
+        "chave" : "produto:PL-COL-013",
+        "titulo" : "Joelheira de Vôlei Arremesso (Par)",
+        "distancia" : 0.5361574611757665,
+        "precoCentavos" : 7990,
+        "estoque" : 12,
+        "citado" : false
+      }, {
+        "n" : 6,
+        "chave" : "produto:PL-ACA-010",
+        "titulo" : "Kit Elásticos de Resistência Pulsofit",
+        "distancia" : 0.5393293546830839,
+        "precoCentavos" : 6990,
+        "estoque" : 14,
+        "citado" : false
+      }, {
+        "n" : 7,
+        "chave" : "produto:PL-RAQ-024",
+        "titulo" : "Cesto de Bolas Rededouro",
+        "distancia" : 0.5395375513754808,
+        "precoCentavos" : 15990,
+        "estoque" : 2,
+        "citado" : false
+      }, {
+        "n" : 8,
+        "chave" : "produto:PL-ACA-007",
+        "titulo" : "Banco de Supino Regulável Ferrobase",
+        "distancia" : 0.5407651662826505,
+        "precoCentavos" : 89990,
+        "estoque" : 2,
+        "citado" : false
+      } ],
+      "tempos" : {
+        "vetorMs" : 1704,
+        "buscaMs" : 114,
+        "respostaMs" : 5878,
+        "totalMs" : 7697
+      },
+      "tokensDeContexto" : 2928
+    }
+  }, {
+    "id" : "H04",
+    "pergunta" : "Existe algum tenis de numero 41?",
+    "status" : 200,
+    "ms" : 45990,
+    "resposta" : {
+      "encontrado" : false,
+      "resposta" : "Temos alguns modelos de tênis no catálogo, mas não encontrei a informação de numeração (como o 41) em nenhum deles. Não consigo confirmar se há o número 41.",
+      "fontes" : [ ],
+      "trechos" : [ {
+        "n" : 1,
+        "chave" : "produto:PL-RAQ-021",
+        "titulo" : "Bolinhas de Tênis de Mesa Rededouro (6 Unidades)",
+        "distancia" : 0.5881331755956203,
+        "precoCentavos" : 1990,
+        "estoque" : 30,
+        "citado" : false
+      }, {
+        "n" : 2,
+        "chave" : "produto:PL-COL-012",
+        "titulo" : "Tênis de Vôlei Arremesso Bloqueio",
+        "distancia" : 0.599656546136346,
+        "precoCentavos" : 37990,
+        "estoque" : 5,
+        "citado" : false
+      }, {
+        "n" : 3,
+        "chave" : "produto:PL-COL-011",
+        "titulo" : "Tênis de Basquete Arremesso Garrafão",
+        "distancia" : 0.6002463340612444,
+        "precoCentavos" : 49990,
+        "estoque" : 4,
+        "citado" : false
+      }, {
+        "n" : 4,
+        "chave" : "produto:PL-RAQ-016",
+        "titulo" : "Tênis para Saibro Rededouro Fundo de Quadra",
+        "distancia" : 0.6037336526075802,
+        "precoCentavos" : 42990,
+        "estoque" : 4,
+        "citado" : false
+      }, {
+        "n" : 5,
+        "chave" : "produto:PL-RAQ-004",
+        "titulo" : "Raquete de Tênis Rededouro Saque 100",
+        "distancia" : 0.6043845533017931,
+        "precoCentavos" : 59990,
+        "estoque" : 5,
+        "citado" : false
+      }, {
+        "n" : 6,
+        "chave" : "produto:PL-COR-008",
+        "titulo" : "Tênis Passolar Leveza Feminino",
+        "distancia" : 0.6072696319497071,
+        "precoCentavos" : 27990,
+        "estoque" : 0,
+        "citado" : false
+      }, {
+        "n" : 7,
+        "chave" : "produto:PL-COR-006",
+        "titulo" : "Tênis Passolar Ritmo",
+        "distancia" : 0.6108209490776034,
+        "precoCentavos" : 31990,
+        "estoque" : 9,
+        "citado" : false
+      }, {
+        "n" : 8,
+        "chave" : "produto:PL-COL-019",
+        "titulo" : "Coletes de Treino Quadrante (10 Unidades)",
+        "distancia" : 0.6195373606406008,
+        "precoCentavos" : 14990,
+        "estoque" : 6,
+        "citado" : false
+      } ],
+      "tempos" : {
+        "vetorMs" : 40177,
+        "buscaMs" : 102,
+        "respostaMs" : 5687,
+        "totalMs" : 45967
+      },
+      "tokensDeContexto" : 3001
+    }
+  }, {
+    "id" : "H05",
+    "pergunta" : "Qual o maior produto de vocês?",
+    "status" : 200,
+    "ms" : 9443,
+    "resposta" : {
+      "encontrado" : false,
+      "resposta" : "Não encontrei essa informação no catálogo da loja: os produtos não trazem as dimensões completas para comparar tamanhos.",
+      "fontes" : [ ],
+      "trechos" : [ {
+        "n" : 1,
+        "chave" : "produto:PL-COL-021",
+        "titulo" : "Meião Quadrante",
+        "distancia" : 0.5593280994291376,
+        "precoCentavos" : 3490,
+        "estoque" : 25,
+        "citado" : false
+      }, {
+        "n" : 2,
+        "chave" : "produto:PL-RAQ-014",
+        "titulo" : "Protetor de Borda Saquevivo",
+        "distancia" : 0.5693705040591648,
+        "precoCentavos" : 3490,
+        "estoque" : 18,
+        "citado" : false
+      }, {
+        "n" : 3,
+        "chave" : "produto:PL-COL-007",
+        "titulo" : "Caneleira Quadrante",
+        "distancia" : 0.5711277425289154,
+        "precoCentavos" : 4990,
+        "estoque" : 20,
+        "citado" : false
+      }, {
+        "n" : 4,
+        "chave" : "produto:PL-COL-018",
+        "titulo" : "Apito Quadrante",
+        "distancia" : 0.5732975900173187,
+        "precoCentavos" : 1990,
+        "estoque" : 30,
+        "citado" : false
+      }, {
+        "n" : 5,
+        "chave" : "produto:PL-RAQ-011",
+        "titulo" : "Overgrip Rededouro (3 Unidades)",
+        "distancia" : 0.5748741969391218,
+        "precoCentavos" : 2990,
+        "estoque" : 30,
+        "citado" : false
+      }, {
+        "n" : 6,
+        "chave" : "produto:PL-ACA-013",
+        "titulo" : "Cinto de Musculação Ferrobase",
+        "distancia" : 0.5760177762529552,
+        "precoCentavos" : 15990,
+        "estoque" : 4,
+        "citado" : false
+      }, {
+        "n" : 7,
+        "chave" : "produto:PL-CAM-009",
+        "titulo" : "Colchão Autoinflável Serrabrava",
+        "distancia" : 0.576286792755127,
+        "precoCentavos" : 24990,
+        "estoque" : 0,
+        "citado" : false
+      }, {
+        "n" : 8,
+        "chave" : "produto:PL-CAM-015",
+        "titulo" : "Canivete Multifunção Acampo",
+        "distancia" : 0.5780982673168182,
+        "precoCentavos" : 9990,
+        "estoque" : 13,
+        "citado" : false
+      } ],
+      "tempos" : {
+        "vetorMs" : 2872,
+        "buscaMs" : 65,
+        "respostaMs" : 6488,
+        "totalMs" : 9426
+      },
+      "tokensDeContexto" : 2900
+    }
+  }, {
+    "id" : "H06",
+    "pergunta" : "Qual o produto com maior custo beneficio relacionado a cozinha?",
+    "status" : 200,
+    "ms" : 7523,
+    "resposta" : {
+      "encontrado" : true,
+      "resposta" : "O catálogo não traz avaliações nem comparação de custo-benefício, então não consigo apontar um \"melhor\". Entre os itens de cozinha, tenho estes: o Kit Panelas Serrabrava 4 Peças (R$ 159,90, 9 em estoque), com duas panelas, frigideira e caneca de alumínio que encaixam uma na outra, e o Fogareiro Acampo Compacto (R$ 129,90, 8 em estoque), que ferve 1 litro em cerca de 4 minutos. Há também a Lona Multiuso Acampo 3x3 (R$ 79,90, 10 em estoque), que cobre a área da cozinha. Se você quiser cozinhar com um conjunto completo, o kit de panelas é o que reúne mais peças por um preço só.",
+      "fontes" : [ {
+        "n" : 1,
+        "chave" : "produto:PL-CAM-012",
+        "titulo" : "Kit Panelas Serrabrava 4 Peças",
+        "precoCentavos" : 15990,
+        "estoque" : 9
+      }, {
+        "n" : 3,
+        "chave" : "produto:PL-CAM-011",
+        "titulo" : "Fogareiro Acampo Compacto",
+        "precoCentavos" : 12990,
+        "estoque" : 8
+      }, {
+        "n" : 4,
+        "chave" : "produto:PL-CAM-021",
+        "titulo" : "Lona Multiuso Acampo 3x3",
+        "precoCentavos" : 7990,
+        "estoque" : 10
+      } ],
+      "trechos" : [ {
+        "n" : 1,
+        "chave" : "produto:PL-CAM-012",
+        "titulo" : "Kit Panelas Serrabrava 4 Peças",
+        "distancia" : 0.5993219256805219,
+        "precoCentavos" : 15990,
+        "estoque" : 9,
+        "citado" : true
+      }, {
+        "n" : 2,
+        "chave" : "produto:PL-ACA-024",
+        "titulo" : "Coqueteleira Pulsofit",
+        "distancia" : 0.605943792704117,
+        "precoCentavos" : 2490,
+        "estoque" : 24,
+        "citado" : false
+      }, {
+        "n" : 3,
+        "chave" : "produto:PL-CAM-011",
+        "titulo" : "Fogareiro Acampo Compacto",
+        "distancia" : 0.617660485645503,
+        "precoCentavos" : 12990,
+        "estoque" : 8,
+        "citado" : true
+      }, {
+        "n" : 4,
+        "chave" : "produto:PL-CAM-021",
+        "titulo" : "Lona Multiuso Acampo 3x3",
+        "distancia" : 0.6256444156169865,
+        "precoCentavos" : 7990,
+        "estoque" : 10,
+        "citado" : true
+      }, {
+        "n" : 5,
+        "chave" : "produto:PL-YOG-007",
+        "titulo" : "Almofada de Meditação Respiralma",
+        "distancia" : 0.6492760390474767,
+        "precoCentavos" : 11990,
+        "estoque" : 6,
+        "citado" : false
+      }, {
+        "n" : 6,
+        "chave" : "produto:PL-CAM-017",
+        "titulo" : "Cadeira Dobrável Serrabrava",
+        "distancia" : 0.6571487801404983,
+        "precoCentavos" : 11990,
+        "estoque" : 0,
+        "citado" : false
+      }, {
+        "n" : 7,
+        "chave" : "produto:PL-CAM-018",
+        "titulo" : "Mesa Dobrável Acampo",
+        "distancia" : 0.6573788727892111,
+        "precoCentavos" : 19990,
+        "estoque" : 4,
+        "citado" : false
+      }, {
+        "n" : 8,
+        "chave" : "documento:garantia#garantia-legal",
+        "titulo" : "Garantia",
+        "distancia" : 0.662379185103124,
+        "precoCentavos" : null,
+        "estoque" : null,
+        "citado" : false
+      } ],
+      "tempos" : {
+        "vetorMs" : 574,
+        "buscaMs" : 97,
+        "respostaMs" : 6835,
+        "totalMs" : 7508
+      },
+      "tokensDeContexto" : 2957
+    }
+  } ]
+}

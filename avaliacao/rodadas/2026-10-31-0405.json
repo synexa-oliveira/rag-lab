@@ -1,0 +1,350 @@
+{
+  "quando" : "2026-10-31-0405",
+  "degrau" : "1 (só sentido)",
+  "grupos" : [ "filtro" ],
+  "perguntas" : [ ],
+  "filtro" : [ {
+    "id" : "F01",
+    "pergunta" : "Tem alguma coisa de camping abaixo de R$ 50 em estoque?",
+    "status" : 200,
+    "ms" : 6091,
+    "acertou" : false,
+    "motivos" : [ "não citou a fonte produto:PL-CAM-022", "faltou o fato [Bússola]" ],
+    "resposta" : {
+      "encontrado" : true,
+      "resposta" : "Sim! O Isolante Térmico Acampo EVA custa R$ 49,90 e tem 20 unidades em estoque. É de EVA de 10 mm, enrola e prende na mochila. Não encontrei outros itens de camping abaixo de R$ 50 no catálogo.",
+      "fontes" : [ {
+        "n" : 3,
+        "chave" : "produto:PL-CAM-008",
+        "titulo" : "Isolante Térmico Acampo EVA",
+        "precoCentavos" : 4990,
+        "estoque" : 20
+      } ],
+      "trechos" : [ {
+        "n" : 1,
+        "chave" : "produto:PL-CAM-009",
+        "titulo" : "Colchão Autoinflável Serrabrava",
+        "distancia" : 0.4724349818359308,
+        "precoCentavos" : 24990,
+        "estoque" : 0,
+        "citado" : false
+      }, {
+        "n" : 2,
+        "chave" : "produto:PL-CAM-007",
+        "titulo" : "Saco de Dormir Acampo Verão",
+        "distancia" : 0.4749628148961904,
+        "precoCentavos" : 14990,
+        "estoque" : 10,
+        "citado" : false
+      }, {
+        "n" : 3,
+        "chave" : "produto:PL-CAM-008",
+        "titulo" : "Isolante Térmico Acampo EVA",
+        "distancia" : 0.478141411487502,
+        "precoCentavos" : 4990,
+        "estoque" : 20,
+        "citado" : true
+      }, {
+        "n" : 4,
+        "chave" : "produto:PL-CAM-006",
+        "titulo" : "Saco de Dormir Serrabrava Inverno",
+        "distancia" : 0.4803673183808509,
+        "precoCentavos" : 37990,
+        "estoque" : 4,
+        "citado" : false
+      }, {
+        "n" : 5,
+        "chave" : "produto:PL-CAM-013",
+        "titulo" : "Cantil Acampo 1 Litro",
+        "distancia" : 0.4879311017949046,
+        "precoCentavos" : 5990,
+        "estoque" : 16,
+        "citado" : false
+      }, {
+        "n" : 6,
+        "chave" : "produto:PL-CAM-016",
+        "titulo" : "Rede de Descanso Acampo com Mosquiteiro",
+        "distancia" : 0.4911987337112784,
+        "precoCentavos" : 13990,
+        "estoque" : 5,
+        "citado" : false
+      }, {
+        "n" : 7,
+        "chave" : "produto:PL-CAM-001",
+        "titulo" : "Barraca Serrabrava Cume 2",
+        "distancia" : 0.4918559638218867,
+        "precoCentavos" : 59990,
+        "estoque" : 7,
+        "citado" : false
+      }, {
+        "n" : 8,
+        "chave" : "produto:PL-CAM-018",
+        "titulo" : "Mesa Dobrável Acampo",
+        "distancia" : 0.49918149409238954,
+        "precoCentavos" : 19990,
+        "estoque" : 4,
+        "citado" : false
+      } ],
+      "tempos" : {
+        "vetorMs" : 342,
+        "buscaMs" : 6,
+        "respostaMs" : 5422,
+        "totalMs" : 5771
+      },
+      "tokensDeContexto" : 3042
+    }
+  }, {
+    "id" : "F02",
+    "pergunta" : "Qual produto de corrida custa menos de R$ 50 e está em estoque?",
+    "status" : 200,
+    "ms" : 5618,
+    "acertou" : false,
+    "motivos" : [ "disse que não encontrou (encontrado = false)", "não citou a fonte produto:PL-COR-015", "faltou o fato [Viseira]" ],
+    "resposta" : {
+      "encontrado" : false,
+      "resposta" : "Não encontrei no catálogo nenhum produto de corrida por menos de R$ 50 em estoque. Os produtos de corrida disponíveis custam a partir de R$ 59,90.",
+      "fontes" : [ ],
+      "trechos" : [ {
+        "n" : 1,
+        "chave" : "produto:PL-COR-019",
+        "titulo" : "Pochete de Corrida Aurivento",
+        "distancia" : 0.5646409651851071,
+        "precoCentavos" : 6490,
+        "estoque" : 11,
+        "citado" : false
+      }, {
+        "n" : 2,
+        "chave" : "produto:PL-COL-007",
+        "titulo" : "Caneleira Quadrante",
+        "distancia" : 0.57094195062268,
+        "precoCentavos" : 4990,
+        "estoque" : 20,
+        "citado" : false
+      }, {
+        "n" : 3,
+        "chave" : "produto:PL-COR-009",
+        "titulo" : "Meia de Corrida Passolar Cano Curto (3 pares)",
+        "distancia" : 0.5722719089822816,
+        "precoCentavos" : 5990,
+        "estoque" : 25,
+        "citado" : false
+      }, {
+        "n" : 4,
+        "chave" : "produto:PL-CAM-009",
+        "titulo" : "Colchão Autoinflável Serrabrava",
+        "distancia" : 0.5734167353262456,
+        "precoCentavos" : 24990,
+        "estoque" : 0,
+        "citado" : false
+      }, {
+        "n" : 5,
+        "chave" : "produto:PL-COR-005",
+        "titulo" : "Tênis Infantil Aurivento Primeiros Passos",
+        "distancia" : 0.5748593978541863,
+        "precoCentavos" : 17990,
+        "estoque" : 0,
+        "citado" : false
+      }, {
+        "n" : 6,
+        "chave" : "produto:PL-COR-020",
+        "titulo" : "Meia de Compressão Passolar",
+        "distancia" : 0.5812666665752722,
+        "precoCentavos" : 7990,
+        "estoque" : 9,
+        "citado" : false
+      }, {
+        "n" : 7,
+        "chave" : "produto:PL-COL-021",
+        "titulo" : "Meião Quadrante",
+        "distancia" : 0.5817003721505468,
+        "precoCentavos" : 3490,
+        "estoque" : 25,
+        "citado" : false
+      }, {
+        "n" : 8,
+        "chave" : "produto:PL-CIC-019",
+        "titulo" : "Bolsa de Selim Pedalume",
+        "distancia" : 0.5858109491096796,
+        "precoCentavos" : 5990,
+        "estoque" : 14,
+        "citado" : false
+      } ],
+      "tempos" : {
+        "vetorMs" : 243,
+        "buscaMs" : 8,
+        "respostaMs" : 5347,
+        "totalMs" : 5599
+      },
+      "tokensDeContexto" : 2971
+    }
+  }, {
+    "id" : "F03",
+    "pergunta" : "O que vocês têm por menos de R$ 20?",
+    "status" : 200,
+    "ms" : 4773,
+    "acertou" : false,
+    "motivos" : [ "disse que não encontrou (encontrado = false)", "não citou a fonte produto:PL-RAQ-023", "não citou a fonte produto:PL-COL-018", "não citou a fonte produto:PL-RAQ-021", "faltou o fato [Antivibrador]", "faltou o fato [Apito]", "faltou o fato [Bolinhas]" ],
+    "resposta" : {
+      "encontrado" : false,
+      "resposta" : "Não encontrei no catálogo nenhum produto por menos de R$ 20. O item mais em conta que consta é o Kit Reparo de Pneu Pedalume, por R$ 24,90.",
+      "fontes" : [ ],
+      "trechos" : [ {
+        "n" : 1,
+        "chave" : "produto:PL-CIC-019",
+        "titulo" : "Bolsa de Selim Pedalume",
+        "distancia" : 0.5425843323817379,
+        "precoCentavos" : 5990,
+        "estoque" : 14,
+        "citado" : false
+      }, {
+        "n" : 2,
+        "chave" : "produto:PL-COR-019",
+        "titulo" : "Pochete de Corrida Aurivento",
+        "distancia" : 0.5441266946943601,
+        "precoCentavos" : 6490,
+        "estoque" : 11,
+        "citado" : false
+      }, {
+        "n" : 3,
+        "chave" : "produto:PL-RAQ-024",
+        "titulo" : "Cesto de Bolas Rededouro",
+        "distancia" : 0.5460088307868008,
+        "precoCentavos" : 15990,
+        "estoque" : 2,
+        "citado" : false
+      }, {
+        "n" : 4,
+        "chave" : "produto:PL-RAQ-005",
+        "titulo" : "Raquete de Tênis Infantil Rededouro 23",
+        "distancia" : 0.5491471349176298,
+        "precoCentavos" : 19990,
+        "estoque" : 7,
+        "citado" : false
+      }, {
+        "n" : 5,
+        "chave" : "produto:PL-CAM-005",
+        "titulo" : "Mochila Acampo Ataque 20",
+        "distancia" : 0.5496695160077849,
+        "precoCentavos" : 18990,
+        "estoque" : 12,
+        "citado" : false
+      }, {
+        "n" : 6,
+        "chave" : "produto:PL-RAQ-020",
+        "titulo" : "Kit Tênis de Mesa Saquevivo",
+        "distancia" : 0.5538439218811864,
+        "precoCentavos" : 7990,
+        "estoque" : 10,
+        "citado" : false
+      }, {
+        "n" : 7,
+        "chave" : "produto:PL-YOG-004",
+        "titulo" : "Tapete de Yoga Alongare Viagem",
+        "distancia" : 0.5561174519202025,
+        "precoCentavos" : 9990,
+        "estoque" : 5,
+        "citado" : false
+      }, {
+        "n" : 8,
+        "chave" : "produto:PL-CIC-013",
+        "titulo" : "Kit Reparo de Pneu Pedalume",
+        "distancia" : 0.5561589268777514,
+        "precoCentavos" : 2490,
+        "estoque" : 25,
+        "citado" : false
+      } ],
+      "tempos" : {
+        "vetorMs" : 264,
+        "buscaMs" : 8,
+        "respostaMs" : 4483,
+        "totalMs" : 4756
+      },
+      "tokensDeContexto" : 2973
+    }
+  }, {
+    "id" : "F04",
+    "pergunta" : "Tem algum item de yoga abaixo de R$ 30 em estoque?",
+    "status" : 200,
+    "ms" : 50886,
+    "acertou" : false,
+    "motivos" : [ "disse que não encontrou (encontrado = false)", "não citou a fonte produto:PL-YOG-013", "não citou a fonte produto:PL-YOG-006", "faltou o fato [Bolinha de Massagem]", "faltou o fato [Cinta]" ],
+    "resposta" : {
+      "encontrado" : false,
+      "resposta" : "Não encontrei no catálogo nenhum item de yoga abaixo de R$ 30 em estoque. O mais barato disponível é o Bloco de Yoga Respiralma, por R$ 39,90 (20 em estoque).",
+      "fontes" : [ ],
+      "trechos" : [ {
+        "n" : 1,
+        "chave" : "produto:PL-YOG-009",
+        "titulo" : "Roda de Yoga Respiralma",
+        "distancia" : 0.43555435154165834,
+        "precoCentavos" : 14990,
+        "estoque" : 0,
+        "citado" : false
+      }, {
+        "n" : 2,
+        "chave" : "produto:PL-YOG-004",
+        "titulo" : "Tapete de Yoga Alongare Viagem",
+        "distancia" : 0.44544607400894165,
+        "precoCentavos" : 9990,
+        "estoque" : 5,
+        "citado" : false
+      }, {
+        "n" : 3,
+        "chave" : "produto:PL-YOG-022",
+        "titulo" : "Saco de Areia para Yoga Alongare",
+        "distancia" : 0.44911862026230653,
+        "precoCentavos" : 5990,
+        "estoque" : 6,
+        "citado" : false
+      }, {
+        "n" : 4,
+        "chave" : "produto:PL-YOG-005",
+        "titulo" : "Bloco de Yoga Respiralma",
+        "distancia" : 0.45855605602264404,
+        "precoCentavos" : 3990,
+        "estoque" : 20,
+        "citado" : false
+      }, {
+        "n" : 5,
+        "chave" : "produto:PL-YOG-023",
+        "titulo" : "Cobertor de Yoga Respiralma",
+        "distancia" : 0.46518692581731425,
+        "precoCentavos" : 9990,
+        "estoque" : 7,
+        "citado" : false
+      }, {
+        "n" : 6,
+        "chave" : "produto:PL-YOG-001",
+        "titulo" : "Tapete de Yoga Respiralma TPE 6 mm",
+        "distancia" : 0.46570232714996673,
+        "precoCentavos" : 12990,
+        "estoque" : 8,
+        "citado" : false
+      }, {
+        "n" : 7,
+        "chave" : "produto:PL-YOG-017",
+        "titulo" : "Top de Yoga Alongare",
+        "distancia" : 0.46770230128155243,
+        "precoCentavos" : 7990,
+        "estoque" : 14,
+        "citado" : false
+      }, {
+        "n" : 8,
+        "chave" : "produto:PL-YOG-016",
+        "titulo" : "Legging de Yoga Respiralma",
+        "distancia" : 0.4703378642008105,
+        "precoCentavos" : 13990,
+        "estoque" : 12,
+        "citado" : false
+      } ],
+      "tempos" : {
+        "vetorMs" : 46576,
+        "buscaMs" : 9,
+        "respostaMs" : 4286,
+        "totalMs" : 50873
+      },
+      "tokensDeContexto" : 2985
+    }
+  } ],
+  "doHenrique" : [ ]
+}

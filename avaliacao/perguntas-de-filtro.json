@@ -1,0 +1,18 @@
+[
+  {"id": "F01", "pergunta": "Tem alguma coisa de camping abaixo de R$ 50 em estoque?",
+   "testa": "FILTRO com mais de 8 candidatos: 24 produtos de camping parecem certos pelo sentido, só 2 passam no preço e no estoque",
+   "armadilha": false, "criterio_fontes": "todas", "fontes_esperadas": ["produto:PL-CAM-022", "produto:PL-CAM-008"],
+   "fatos_esperados": [["Bússola"], ["Isolante"]]},
+  {"id": "F02", "pergunta": "Qual produto de corrida custa menos de R$ 50 e está em estoque?",
+   "testa": "FILTRO com mais de 8 candidatos e esgotado no meio: a braçadeira (R$ 39,90) é mais barata, mas está esgotada; a resposta é a viseira",
+   "armadilha": false, "criterio_fontes": "todas", "fontes_esperadas": ["produto:PL-COR-015"],
+   "fatos_esperados": [["Viseira"]]},
+  {"id": "F03", "pergunta": "O que vocês têm por menos de R$ 20?",
+   "testa": "FILTRO sem categoria nenhuma: os 192 produtos são candidatos e a pergunta não tem sentido que aponte para os 3 certos",
+   "armadilha": false, "criterio_fontes": "todas", "fontes_esperadas": ["produto:PL-RAQ-023", "produto:PL-COL-018", "produto:PL-RAQ-021"],
+   "fatos_esperados": [["Antivibrador"], ["Apito"], ["Bolinhas"]]},
+  {"id": "F04", "pergunta": "Tem algum item de yoga abaixo de R$ 30 em estoque?",
+   "testa": "FILTRO com mais de 8 candidatos: 24 produtos de yoga e bem-estar, só 2 passam no preço e no estoque",
+   "armadilha": false, "criterio_fontes": "todas", "fontes_esperadas": ["produto:PL-YOG-013", "produto:PL-YOG-006"],
+   "fatos_esperados": [["Bolinha de Massagem"], ["Cinta"]]}
+]
